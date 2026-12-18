@@ -1,4 +1,4 @@
-<svg width="500" height="90" viewBox="0 0 500 90" xmlns="http://w3.org/2000/svg">
+<svg width="500" height="90" viewBox="0 0 500 90" xmlns="http://w3.org">
   <style>
     .text {
       font-family: 'Fira Code', 'Segoe UI', Roboto, monospace;
@@ -50,3 +50,4 @@
   <text x="50%" y="52%" class="text slice2">Stellarift</text>
   <text x="50%" y="52%" class="text base">Stellarift</text>
 </svg>
+
