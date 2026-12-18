@@ -43,7 +43,7 @@
 ###
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Stellarift&layout=compact&theme=bear&hide_border=true&locale=ru" alt="Top Langs" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Stellarift&layout=compact&theme=bear&hide_border=true&locale=ru&hide=makefile,cmake" alt="Top Langs" />
 </p>
 
 ###
