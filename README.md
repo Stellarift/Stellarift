@@ -1,5 +1,5 @@
-p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1E00,100:FF6B00&height=150&section=header&text=Stellarift&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" alt="Stellarift" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=1&pause=999999&color=FF6B00&center=true&vCenter=true&width=435&lines=Stellarift" />
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF6B00&center=true&vCenter=true&width=435&lines=This+world+shall+know+pain.;Almighty+Push...;Shinra+Tensei!" alt="Typing SVG" />
