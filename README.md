@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&color=0:FF6B00,100:FF1E00&height=90&section=header&text=Stellarift&fontSize=55&fontColor=FF6B00&animation=twinkling" alt="Stellarift Glitch" />
+  <img src="glitch.svg" alt="Stellarift" />
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF6B00&center=true&vCenter=true&width=435&lines=This+world+shall+know+pain.;Almighty+Push...;Shinra+Tensei!" alt="Typing SVG" />
