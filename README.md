@@ -40,13 +40,13 @@
 ###
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Stellarift&theme=bear&show_icons=true&hide_border=true&count_private=true&locale=ru">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Stellarift&theme=title_color=FF6B00&icon_color=FF6B00&ring_color=FF6B00&text_color=E5E5E5&bg_color=171717&show_icons=true&hide_border=true&count_private=true&locale=ru">
 </p>
 
 ###
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Stellarift&layout=compact&theme=bear&hide_border=true&locale=ru&hide=makefile,cmake" alt="Top Langs" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Stellarift&layout=compact&theme=title_color=FF6B00&icon_color=FF6B00&ring_color=FF6B00&text_color=E5E5E5&bg_color=171717&hide_border=true&locale=ru&hide=makefile,cmake" alt="Top Langs" />
 </p>
 
 ###
