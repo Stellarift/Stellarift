@@ -1,4 +1,4 @@
-<h1 align="center">⚡ Stellarift / Java's yellow lightning </h1>
+<h1 align="center">🌀 Stellarift / This world shall know pain </h1>
 
 ###
 
