@@ -40,21 +40,21 @@
 ###
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Stellarift&theme=title_color=FF6B00&icon_color=FF6B00&ring_color=FF6B00&text_color=E5E5E5&bg_color=171717&show_icons=true&hide_border=true&count_private=true&locale=ru">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Stellarift&title_color=FF6B00&icon_color=FF6B00&ring_color=FF6B00&text_color=E5E5E5&bg_color=171717&show_icons=true&hide_border=true&count_private=true&locale=ru">
 </p>
 
 ###
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Stellarift&layout=compact&theme=title_color=FF6B00&icon_color=FF6B00&ring_color=FF6B00&text_color=E5E5E5&bg_color=171717&hide_border=true&locale=ru&hide=makefile,cmake" alt="Top Langs" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Stellarift&layout=compact&title_color=FF6B00&icon_color=FF6B00&ring_color=FF6B00&text_color=E5E5E5&bg_color=171717&hide_border=true&locale=ru&hide=makefile,cmake" alt="Top Langs" />
 </p>
 
 ###
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Stellarift/Stellarift/refs/heads/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Stellarift/Stellarift/refs/heads/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Stellarift/Stellarift/refs/heads/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Stellarift/Stellarift/refs/heads/output/github-contribution-grid-snake-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Stellarift/Stellarift/refs/heads/output/github-contribution-grid-snake.svg?v=2" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Stellarift/Stellarift/refs/heads/output/github-contribution-grid-snake.svg?v=2" />
   </picture>
 </p>
